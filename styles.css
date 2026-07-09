@@ -1,0 +1,53 @@
+
+:root{
+  --bg-0: #071226;
+  --bg-1: #0f1720;
+  --card: rgba(255,255,255,0.04);
+  --glass: rgba(255,255,255,0.03);
+  --text: #e6eef8;
+  --muted: #9fb0c8;
+  --accent: #ff5252;
+  --accent-2: #7c3aed;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:linear-gradient(180deg,var(--bg-0),var(--bg-1));color:var(--text);-webkit-font-smoothing:antialiased}
+
+.container{max-width:1060px;margin:0 auto;padding:24px}
+
+.site-header{backdrop-filter:blur(6px);background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-bottom:1px solid rgba(255,255,255,0.03)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-weight:700;font-size:18px;letter-spacing:0.6px}
+.nav{display:flex;gap:14px}
+.nav-link{color:var(--muted);text-decoration:none;font-weight:600}
+.nav-link:hover{color:var(--text)}
+
+.layout{display:grid;grid-template-columns:320px 1fr;gap:20px;align-items:start;padding-top:28px;padding-bottom:28px}
+.card{background:var(--glass);border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+.side .photo-wrap{display:block;overflow:hidden;border-radius:10px;margin-bottom:12px}
+.side img{width:100%;height:auto;display:block;object-fit:cover}
+.meta h1{margin:6px 0 4px;font-size:20px}
+.muted{color:var(--muted);font-size:13px}
+
+.badge{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-top:6px;box-shadow:0 6px 18px rgba(124,58,237,0.12)}
+
+.actions{display:flex;gap:10px;margin-top:12px}
+.btn{padding:8px 12px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;box-shadow:0 6px 18px rgba(124,58,237,0.12)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+
+.content .tag{color:var(--muted);margin:0 0 8px}
+.content h2{margin-top:0;font-size:22px}
+.content p{line-height:1.7;color:var(--text);margin-bottom:12px}
+.notes{margin-top:18px}
+
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:18px 0;color:var(--muted);font-size:13px}
+
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;}
+  .side{order:2}
+  .content{order:1}
+}
+
